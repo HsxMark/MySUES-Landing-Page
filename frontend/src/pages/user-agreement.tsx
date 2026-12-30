@@ -1,0 +1,177 @@
+import Head from "next/head";
+import Image from "next/image";
+import Link from "next/link";
+import { SwitchThemeButton } from "@/components/switch-theme-button";
+
+export default function UserAgreement() {
+  return (
+    <>
+      <Head>
+        <title>三旋翼课程表 - 用户协议</title>
+        <meta
+          name="description"
+          content="三旋翼课程表（My SUES） 软件用户与服务协议"
+        />
+      </Head>
+
+      <div className="flex min-h-screen flex-col bg-[var(--background)] text-[var(--foreground)]">
+        {/* 顶部小页眉 */}
+        <header className="sticky top-0 z-40 border-b border-[var(--border)] bg-[var(--background)]/95 backdrop-blur-md">
+          <div className="mx-auto flex h-16 w-full max-w-3xl items-center justify-between px-6">
+            <Link href="/" className="flex items-center gap-2">
+              <Image
+                src="/image/mysues/MySUES.png"
+                alt="三旋翼课程表"
+                width={32}
+                height={32}
+                className="h-8 w-8 rounded-lg"
+              />
+              <span className="font-semibold tracking-tight">三旋翼课程表</span>
+            </Link>
+            <div className="flex items-center gap-3">
+              <Link
+                href="/"
+                className="text-sm text-[var(--muted)] transition-colors hover:text-[var(--foreground)]"
+              >
+                首页
+              </Link>
+              <SwitchThemeButton />
+            </div>
+          </div>
+        </header>
+
+        <main className="flex-1">
+          <article className="mx-auto w-full max-w-3xl px-6 py-12 sm:py-16">
+            <h1 className="text-3xl font-bold tracking-tight sm:text-4xl">
+              三旋翼课程表（My SUES） 软件用户与服务协议
+            </h1>
+            <p className="mt-4 leading-7">
+              重要提示：请务必仔细阅读、理解并同意本协议的全部内容，特别是以下以加粗或下划线标示的免除或限制责任、法律适用与争议解决的条款。您下载、安装、登录、使用本软件及相关服务的行为，即视为您已充分阅读、理解并接受本协议的全部内容，自愿遵守本协议的约定。如您不同意本协议的任何内容，请立即停止使用本软件及相关服务。
+            </p>
+            <h2 className="mt-10 text-xl font-bold sm:text-2xl">
+              第1条 软件性质与声明
+            </h2>
+            <p className="mt-4 leading-7">
+              1.1
+              三旋翼课程表（以下简称“本软件”）是一款由第三方独立开发者（以下简称“开发者”）独立开发、维护的个人工具软件。
+            </p>
+            <p className="mt-4 leading-7">
+              1.2 本软件旨在为用户提供课程表、成绩、考试等信息查询的辅助功能。
+            </p>
+            <p className="mt-4 leading-7">
+              1.3 本软件<strong>并非任何学校官方发布或授权的正式产品</strong>
+              ，与任何学校及其行政部门之间不存在任何隶属、委托或合作关系。
+            </p>
+            <h2 className="mt-10 text-xl font-bold sm:text-2xl">
+              第2条 数据交互与账号安全
+            </h2>
+            <p className="mt-4 leading-7">
+              2.1 本软件通过内嵌网页（WebView）方式访问
+              <strong>特定学校的特定教务系统</strong>
+              网站，您在校方教务系统的登录页面上完成身份验证。
+            </p>
+            <p className="mt-4 leading-7">
+              2.2 您输入的所有账号、密码等身份认证信息，均由您本人直接在
+              <strong>特定学校的特定教务系统网站</strong>
+              的登录页面中输入并提交，本软件
+              <strong>不代为处理、不收集、不保存</strong>
+              上述信息，本软件本地不涉及任何相关内容，也不会将上述信息上传至任何服务器。
+            </p>
+            <p className="mt-4 leading-7">
+              2.3
+              本软件仅对校方教务系统页面进行浏览与数据展示，不替代校方教务系统执行任何与账号、密码相关的认证、处理或存储操作。
+            </p>
+            <h2 className="mt-10 text-xl font-bold sm:text-2xl">
+              第3条 服务内容与风险告知
+            </h2>
+            <p className="mt-4 leading-7">
+              3.1 本软件显示的所有数据均来源于
+              <strong>特定学校的特定教务系统</strong>。开发者
+              <strong>不保证</strong>
+              其获取、解析、展示的数据的实时性、完整性和准确性，一切信息请以学校官方渠道发布为准。
+            </p>
+            <p className="mt-4 leading-7">
+              3.2
+              本软件为个人开发，资源有限，可能随时出现故障、中断、延迟或停止服务的情况，且不提供任何可用性保证。
+            </p>
+            <p className="mt-4 leading-7">
+              3.3
+              您理解并确认，使用本软件访问教务系统相关功能的行为，可能涉及学校关于信息系统使用的管理规定。因此产生的一切后果与责任，由您自行承担，且您承诺不因此向开发者主张任何权利。
+            </p>
+            <h2 className="mt-10 text-xl font-bold sm:text-2xl">
+              第4条 用户义务与承诺
+            </h2>
+            <p className="mt-4 leading-7">
+              4.1
+              您应使用本人真实有效的账号信息，且使用本软件的目的仅限于查询个人相关的学业信息。
+            </p>
+            <p className="mt-4 leading-7">
+              4.2
+              您应保证向本软件提供的学号、密码等身份信息为您本人所有，并对其保密负责。禁止将本软件用于查询他人信息或任何非法、商业用途。
+            </p>
+            <p className="mt-4 leading-7">
+              4.3
+              您承诺遵守学校关于信息系统和网络使用的所有规定。因您使用本软件而违反相关规定所产生的任何后果，由您自行负责。
+            </p>
+            <p className="mt-4 leading-7">
+              4.4
+              您不得对本软件进行反向工程、反编译、破解或任何试图干扰其正常运行的行为。
+            </p>
+            <h2 className="mt-10 text-xl font-bold sm:text-2xl">
+              第5条 免责声明（请重点阅读）
+            </h2>
+            <p className="mt-4 leading-7">
+              5.1
+              本软件按“现状”和“可用”的状态提供，开发者明确放弃任何形式的明示或默示保证，包括但不限于对适销性、特定用途适用性、不侵犯第三方权利的保证。
+            </p>
+            <p className="mt-4 leading-7">
+              5.2
+              在适用法律所允许的最大范围内，开发者不就因使用或无法使用本软件所导致的任何损害（包括但不限于直接、间接、附带、特殊、惩罚性或后果性损害，如数据丢失、学业延误、账号封禁、财产损失等）承担责任，无论该等损害是否基于合同、侵权（包括过失）或其他法律理论产生，也无论开发者是否曾被事先告知该等损害的可能性。本条款不适用于因开发者的故意或重大过失造成的损害。
+            </p>
+            <p className="mt-4 leading-7">
+              5.3
+              因校方教务系统改版、接口变更、安全策略升级等导致本软件无法使用的，开发者不承担任何责任，且无义务提供更新或后续支持。
+            </p>
+            <h2 className="mt-10 text-xl font-bold sm:text-2xl">
+              第6条 隐私说明
+            </h2>
+            <p className="mt-4 leading-7">
+              6.1
+              开发者尊重用户隐私。本软件不处理、不保存您的账号、密码等身份认证信息，您输入的上述信息均由您直接在
+              <strong>特定学校的特定教务系统网站</strong>
+              上提交。为实现功能所必需获取的课程、成绩等数据，仅缓存在您的设备本地以便离线查看。详细说明请查阅本软件的《隐私政策》。
+            </p>
+            <h2 className="mt-10 text-xl font-bold sm:text-2xl">第7条 其他</h2>
+            <p className="mt-4 leading-7">
+              7.1
+              本协议之效力、解释、变更、执行与争议解决均适用中华人民共和国法律。
+            </p>
+            <p className="mt-4 leading-7">
+              7.2
+              因本协议引起的或与本协议有关的任何争议，应首先通过友好协商解决；协商不成的，任何一方均有权将争议提交至开发者所在地有管辖权的人民法院诉讼解决。
+            </p>
+            <p className="mt-4 leading-7">
+              7.3
+              本协议条款无论因何种原因部分无效或不可执行，其余条款仍有效，对双方具有约束力。
+            </p>
+            <p className="mt-4 leading-7">协议发布日期：2026年2月6日</p>
+            <p className="mt-4 leading-7">第一次修订：2026年2月8日</p>
+            <p className="mt-4 leading-7">第二次修订：2026年8月31日</p>
+          </article>
+        </main>
+
+        <footer className="border-t border-[var(--border)]">
+          <div className="mx-auto w-full max-w-3xl px-6 py-8 text-center text-sm text-[var(--muted)]">
+            <Link
+              href="/"
+              className="transition-colors hover:text-[var(--foreground)]"
+            >
+              返回首页
+            </Link>
+            <p className="mt-2">© 2026 三旋翼课程表. 保留所有权利.</p>
+          </div>
+        </footer>
+      </div>
+    </>
+  );
+}

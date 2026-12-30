@@ -733,6 +733,12 @@ export default function Home() {
                     GitHub
                   </a>
                   <Link
+                    href="/user-agreement"
+                    className="text-sm text-[var(--muted)] transition-colors hover:text-[var(--foreground)]"
+                  >
+                    用户协议
+                  </Link>
+                  <Link
                     href="/privacy-policy"
                     className="text-sm text-[var(--muted)] transition-colors hover:text-[var(--foreground)]"
                   >
